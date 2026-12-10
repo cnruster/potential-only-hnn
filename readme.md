@@ -58,12 +58,16 @@ Figures are saved under figures/.
 Statistical tables (mean ± std of trajectory MSE, energy drifts, etc.) are printed to stdout.
 
 ## Citation
-If you use this code, please cite:
-@article{ypcheng2026hamiltonian,
-  title={Learning Potential-Only Hamiltonian Neural Networks from Position-Only Data},
-  author={Cheng, Yiping},
-  journal={arXiv preprint arXiv:XXXX.XXXXX},
-  year={2026}}
+
+If you use this code in your research, please cite the following paper:
+
+```bibtex
+@article{cheng2026potential,
+  title   = {Learning Potential-Only Hamiltonian Neural Networks from Position-Only Data},
+  author  = {Cheng, Yiping},
+  journal = {arXiv preprint arXiv:2612.15103},
+  year    = {2026}}
+```
 
 ## Contact
 
